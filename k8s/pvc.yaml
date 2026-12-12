@@ -1,0 +1,14 @@
+# ============================================================
+# 1. PVC للكود المشترك (nginx + php-fpm)
+# ============================================================
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: app-code
+  namespace: crm-erp
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi
